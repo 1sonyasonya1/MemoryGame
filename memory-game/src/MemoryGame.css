@@ -1,0 +1,45 @@
+.wrapper {
+    position: fixed;
+    inset: 0;
+    background-color: aliceblue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+h1  {
+    font-family: system-ui, sans-serif;
+    font-size: 50px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    gap: 20px;
+
+}
+
+.card {
+    width: 250px;
+    height: 250px;
+    background-color: rgb(138, 115, 127);
+    cursor: pointer;
+}
+
+.disabled {
+    width: 250px;
+    height: 250px;
+    background-color: rgb(215, 209, 212);
+    pointer-events: none;
+}
+
+.card:hover {
+    background-color: rgb(217, 163, 191);
+}
+
+img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
